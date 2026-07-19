@@ -1,0 +1,8 @@
+{
+  "name": "Masai Plumbers",
+  "description": "Nairobi's premium plumbing company serving residential and commercial clients with 24/7 emergency response.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
